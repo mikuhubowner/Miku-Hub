@@ -4,7 +4,7 @@ end
 
 local a=""
 local b=""
-local c="https://raw.githubusercontent.com/mikuhubowner/Miku-Hub/refs/heads/main/s"
+local c="https://raw.githubusercontent.com/mikuhubowner/Miku-Hub/refs/heads/main/Miku%20Hub"
 local d=""
 local e="
 local f=""
